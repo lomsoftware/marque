@@ -1,0 +1,23 @@
+{
+    "name": "marque/marque",
+    "description": "Meta-package for Marque tracker platform - installs all packages",
+    "type": "metapackage",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Letter Of Marque Software",
+            "email": "dan@lom.software",
+            "homepage": "https://lom.software"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/letterofmarque/marque/issues",
+        "source": "https://github.com/letterofmarque/marque"
+    },
+    "require": {
+        "marque/trove": "^0.1 || ^1.0",
+        "marque/bloodhound": "^0.1 || ^1.0",
+        "marque/cennad": "^0.1 || ^1.0",
+        "marque/guise": "^0.1 || ^1.0"
+    }
+}
